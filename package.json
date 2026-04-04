@@ -1,0 +1,21 @@
+{
+  "name": "portfolio-website",
+  "version": "1.0.0",
+  "description": "Professional portfolio website showcasing work experience, projects, and skills",
+  "main": "src/js/main.js",
+  "scripts": {
+    "dev": "npx serve .",
+    "test": "vitest --run",
+    "test:watch": "vitest",
+    "build": "node scripts/minify.js",
+    "prebuild": "echo 'Building optimized assets...'"
+  },
+  "keywords": ["portfolio", "website", "professional"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "vitest": "^1.0.0",
+    "jsdom": "^23.0.0",
+    "fast-check": "^3.15.0"
+  }
+}
