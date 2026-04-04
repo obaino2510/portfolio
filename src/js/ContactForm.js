@@ -317,7 +317,7 @@ export default class ContactForm {
       margin-top: 1.5rem;
       border: 2px solid;
       text-align: center;
-      font-weight: 500;
+      font-weight: 600;
       min-height: 50px;
       width: 100%;
       box-sizing: border-box;
@@ -326,9 +326,9 @@ export default class ContactForm {
       opacity: 1 !important;
       visibility: visible !important;
       background-color: ${isError ? '#fee2e2' : '#d1fae5'} !important;
-      color: ${isError ? '#dc2626' : '#059669'} !important;
+      color: ${isError ? '#991b1b' : '#065f46'} !important;
       border-color: ${isError ? '#dc2626' : '#059669'} !important;
-      font-size: 1rem !important;
+      font-size: 1.125rem !important;
       line-height: 1.5 !important;
     `;
     
