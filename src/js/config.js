@@ -1,6 +1,7 @@
 /**
  * Site Configuration
  * Central configuration file for portfolio website settings
+ * Last updated: 2026-04-04
  */
 
 export const siteConfig = {
