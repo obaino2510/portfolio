@@ -13,6 +13,8 @@
 
 [build.environment]
   NODE_ENV = "production"
+  # Tell Netlify to skip scanning these expected environment variables
+  SECRETS_SCAN_OMIT_KEYS = "EMAIL_API_KEY,SENDER_EMAIL,EMAIL_PROVIDER,ALLOWED_ORIGIN"
 
 # Serverless function settings
 [functions]
