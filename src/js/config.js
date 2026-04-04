@@ -33,18 +33,18 @@ export const siteConfig = {
     bio: 'Passionate software developer with expertise in building modern web applications.',
     email: 'kingobaino@gmail.com',
     phone: '',
-    location: 'Lagos, Nigeria',
+    location: 'Como, Italy',
     
     // Work Experience
     experience: [
       {
-        company: 'Haven',
+        company: 'Sent Entertainment',
         role: 'Software Developer',
-        startDate: '2020-01-01',
+        startDate: '2021-01-01',
         endDate: 'present',
         description: 'Developed comprehensive digital solutions for Como Football Club, including ticketing systems, web presence, and mobile applications.',
         achievements: [
-          'Built full-stack ticketing platform with admin and end-user interfaces at tickets.comofootball.com',
+          'Built full-stack ticketing platform serving over 100,000 users with admin and end-user interfaces at tickets.comofootball.com',
           'Developed and maintained Como Football Club official website at comofootball.com',
           'Created mobile ticketing application for seamless match-day experience'
         ]
@@ -54,12 +54,28 @@ export const siteConfig = {
     // Education
     education: [
       {
-        institution: 'University Name',
-        degree: 'Bachelor of Science',
-        field: 'Computer Science',
-        startDate: '2016-09-01',
-        endDate: '2020-05-01',
-        gpa: '3.8'
+        institution: 'Microverse',
+        degree: 'Computer Software Engineering',
+        field: '',
+        startDate: '2020-01-01',
+        endDate: '2021-12-31',
+        gpa: ''
+      },
+      {
+        institution: 'Nnamdi Azikiwe University',
+        degree: "Master's degree",
+        field: 'Mathematics',
+        startDate: '2014-01-01',
+        endDate: '2019-12-31',
+        gpa: 'Distinction'
+      },
+      {
+        institution: 'Nnamdi Azikiwe University',
+        degree: 'Bachelor of Science - BS',
+        field: 'Mathematics',
+        startDate: '2008-01-01',
+        endDate: '2012-12-31',
+        gpa: 'First class honors'
       }
     ],
     
@@ -98,7 +114,11 @@ export const siteConfig = {
       title: 'Como Football Club Ticketing Platform',
       description: 'A comprehensive ticketing platform for Como Football Club featuring both admin dashboard for ticket management and end-user interface for seamless ticket purchasing experience.',
       technologies: ['Vue.js', 'Node.js', 'Firebase', 'Vuex', 'AWS'],
-      imageUrl: '',
+      images: [
+        '/public/images/projects/ticketing-platform-1.png',
+        '/public/images/projects/ticketing-platform-2.png',
+        '/public/images/projects/ticketing-platform-3.png'
+      ],
       demoUrl: 'https://tickets.comofootball.com/',
       repoUrl: '',
       featured: true,
@@ -109,7 +129,11 @@ export const siteConfig = {
       title: 'Como Football Club Official Website',
       description: 'Official website for Como Football Club providing news, match schedules, team information, and fan engagement features.',
       technologies: ['Vue.js', 'Nuxt.js', 'Pinia', 'AWS'],
-      imageUrl: '',
+      images: [
+        '/public/images/projects/como-website-1.png',
+        '/public/images/projects/como-website-2.png',
+        '/public/images/projects/como-website-3.png'
+      ],
       demoUrl: 'https://comofootball.com/',
       repoUrl: '',
       featured: true,
@@ -117,10 +141,14 @@ export const siteConfig = {
     },
     {
       id: 'project-3',
-      title: 'Como Football Mobile Ticketing App',
-      description: 'Mobile application for Como Football Club fans to purchase tickets, access digital tickets, and receive match-day notifications on the go.',
-      technologies: ['React Native', 'Mobile Development', 'Push Notifications', 'QR Code'],
-      imageUrl: '',
+      title: 'Como 1907',
+      description: 'Hybrid mobile application for Como Football Club fans to purchase tickets, access digital tickets, and receive match-day notifications. Built with Ionic and Capacitor for iOS, Android, and Desktop platforms.',
+      technologies: ['Ionic', 'Vue.js', 'Capacitor', 'Firebase', 'Vuex', 'Vuetify', 'Electron'],
+      images: [
+        '/public/images/projects/como-1907-app-1.png',
+        '/public/images/projects/como-1907-app-2.png',
+        '/public/images/projects/como-1907-app-3.png'
+      ],
       demoUrl: '',
       repoUrl: '',
       featured: false,

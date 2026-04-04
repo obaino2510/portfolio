@@ -294,16 +294,55 @@ export default class ContactForm {
    */
   showFeedback(message, isError) {
     const feedbackElement = this.formElement.querySelector('#form-feedback');
-    if (!feedbackElement) return;
     
+    if (!feedbackElement) {
+      return;
+    }
+    
+    // Clear any existing classes and content
+    feedbackElement.className = 'form-feedback';
+    feedbackElement.textContent = '';
+    
+    // Force a reflow to ensure the element is reset
+    void feedbackElement.offsetHeight;
+    
+    // Set the message
     feedbackElement.textContent = message;
-    feedbackElement.className = isError ? 'form-feedback error' : 'form-feedback success';
-    feedbackElement.style.display = 'block';
+    
+    // Add success or error class
+    feedbackElement.classList.add(isError ? 'error' : 'success');
+    
+    // Force display with inline styles as backup
+    feedbackElement.style.cssText = `
+      display: block !important;
+      padding: 1rem 1.5rem;
+      border-radius: 0.5rem;
+      margin-top: 1.5rem;
+      border: 2px solid;
+      text-align: center;
+      font-weight: 500;
+      min-height: 50px;
+      width: 100%;
+      box-sizing: border-box;
+      position: relative;
+      z-index: 100;
+      opacity: 1;
+      visibility: visible;
+      background-color: ${isError ? '#fee2e2' : '#d1fae5'};
+      color: ${isError ? '#dc2626' : '#059669'};
+      border-color: ${isError ? '#dc2626' : '#059669'};
+    `;
+    
+    // Scroll feedback into view
+    setTimeout(() => {
+      feedbackElement.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }, 100);
     
     // Auto-hide success messages after 5 seconds
     if (!isError) {
       setTimeout(() => {
         feedbackElement.style.display = 'none';
+        feedbackElement.classList.remove('success');
       }, 5000);
     }
   }
@@ -331,7 +370,7 @@ export default class ContactForm {
     const feedbackElement = this.formElement.querySelector('#form-feedback');
     if (feedbackElement) {
       feedbackElement.textContent = '';
-      feedbackElement.style.display = 'none';
+      feedbackElement.className = 'form-feedback';
     }
   }
 }
