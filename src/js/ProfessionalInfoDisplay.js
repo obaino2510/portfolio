@@ -295,14 +295,14 @@ class ProfessionalInfoDisplay {
       // Period
       const period = document.createElement('div');
       period.className = 'education-period';
-      period.textContent = this.formatPeriod(edu.startDate, edu.endDate);
+      period.textContent = this.formatPeriod(edu.startDate, edu.endDate, true);
       eduItem.appendChild(period);
 
-      // GPA (optional)
+      // GPA or Honors (optional)
       if (edu.gpa) {
         const gpa = document.createElement('div');
         gpa.className = 'education-gpa';
-        gpa.textContent = `GPA: ${edu.gpa}`;
+        gpa.textContent = edu.gpa;
         eduItem.appendChild(gpa);
       }
 
@@ -347,12 +347,16 @@ class ProfessionalInfoDisplay {
    * Formats date period for display
    * @param {string} startDate - Start date
    * @param {string} endDate - End date or 'present'
+   * @param {boolean} yearOnly - If true, show only year (default: false)
    * @returns {string} Formatted period string
    */
-  formatPeriod(startDate, endDate) {
+  formatPeriod(startDate, endDate, yearOnly = false) {
     const formatDate = (dateStr) => {
       if (dateStr === 'present') return 'Present';
       const date = new Date(dateStr);
+      if (yearOnly) {
+        return date.toLocaleDateString('en-US', { year: 'numeric' });
+      }
       return date.toLocaleDateString('en-US', { year: 'numeric', month: 'short' });
     };
 
