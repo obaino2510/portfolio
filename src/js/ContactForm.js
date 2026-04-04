@@ -261,7 +261,7 @@ export default class ContactForm {
       
       if (response.ok && result.success) {
         this.showFeedback(result.message || 'Message sent successfully!', false);
-        this.reset();
+        this.reset(true); // Keep the feedback message visible
         return { success: true, message: result.message };
       } else {
         const errorMessage = result.message || 'Failed to send message. Please try alternative contact methods.';
@@ -351,8 +351,9 @@ export default class ContactForm {
 
   /**
    * Resets the form to its initial state
+   * @param {boolean} keepFeedback - Whether to keep the feedback message visible
    */
-  reset() {
+  reset(keepFeedback = false) {
     if (!this.formElement) return;
     
     this.formElement.reset();
@@ -368,11 +369,13 @@ export default class ContactForm {
       input.setAttribute('aria-invalid', 'false');
     });
     
-    // Clear feedback
-    const feedbackElement = this.formElement.querySelector('#form-feedback');
-    if (feedbackElement) {
-      feedbackElement.textContent = '';
-      feedbackElement.className = 'form-feedback';
+    // Clear feedback only if not keeping it
+    if (!keepFeedback) {
+      const feedbackElement = this.formElement.querySelector('#form-feedback');
+      if (feedbackElement) {
+        feedbackElement.textContent = '';
+        feedbackElement.className = 'form-feedback';
+      }
     }
   }
 }
