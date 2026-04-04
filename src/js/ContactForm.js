@@ -326,11 +326,13 @@ export default class ContactForm {
       box-sizing: border-box;
       position: relative;
       z-index: 100;
-      opacity: 1;
-      visibility: visible;
-      background-color: ${isError ? '#fee2e2' : '#d1fae5'};
-      color: ${isError ? '#dc2626' : '#059669'};
-      border-color: ${isError ? '#dc2626' : '#059669'};
+      opacity: 1 !important;
+      visibility: visible !important;
+      background-color: ${isError ? '#fee2e2' : '#d1fae5'} !important;
+      color: ${isError ? '#dc2626' : '#059669'} !important;
+      border-color: ${isError ? '#dc2626' : '#059669'} !important;
+      font-size: 1rem !important;
+      line-height: 1.5 !important;
     `;
     
     // Scroll feedback into view

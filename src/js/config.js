@@ -115,9 +115,9 @@ export const siteConfig = {
       description: 'A comprehensive ticketing platform for Como Football Club featuring both admin dashboard for ticket management and end-user interface for seamless ticket purchasing experience.',
       technologies: ['Vue.js', 'Node.js', 'Firebase', 'Vuex', 'AWS'],
       images: [
-        '/public/images/projects/ticketing-platform-1.png',
-        '/public/images/projects/ticketing-platform-2.png',
-        '/public/images/projects/ticketing-platform-3.png'
+        '/images/projects/ticketing-platform-1.png',
+        '/images/projects/ticketing-platform-2.png',
+        '/images/projects/ticketing-platform-3.png'
       ],
       demoUrl: 'https://tickets.comofootball.com/',
       repoUrl: '',
@@ -130,9 +130,9 @@ export const siteConfig = {
       description: 'Official website for Como Football Club providing news, match schedules, team information, and fan engagement features.',
       technologies: ['Vue.js', 'Nuxt.js', 'Pinia', 'AWS'],
       images: [
-        '/public/images/projects/como-website-1.png',
-        '/public/images/projects/como-website-2.png',
-        '/public/images/projects/como-website-3.png'
+        '/images/projects/como-website-1.png',
+        '/images/projects/como-website-2.png',
+        '/images/projects/como-website-3.png'
       ],
       demoUrl: 'https://comofootball.com/',
       repoUrl: '',
@@ -145,9 +145,9 @@ export const siteConfig = {
       description: 'Hybrid mobile application for Como Football Club fans to purchase tickets, access digital tickets, and receive match-day notifications. Built with Ionic and Capacitor for iOS, Android, and Desktop platforms.',
       technologies: ['Ionic', 'Vue.js', 'Capacitor', 'Firebase', 'Vuex', 'Vuetify', 'Electron'],
       images: [
-        '/public/images/projects/como-1907-app-1.png',
-        '/public/images/projects/como-1907-app-2.png',
-        '/public/images/projects/como-1907-app-3.png'
+        '/images/projects/como-1907-app-1.png',
+        '/images/projects/como-1907-app-2.png',
+        '/images/projects/como-1907-app-3.png'
       ],
       demoUrl: '',
       repoUrl: '',
