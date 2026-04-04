@@ -306,9 +306,6 @@ export default class ContactForm {
     // Force a reflow to ensure the element is reset
     void feedbackElement.offsetHeight;
     
-    // Set the message
-    feedbackElement.textContent = message;
-    
     // Add success or error class
     feedbackElement.classList.add(isError ? 'error' : 'success');
     
@@ -334,6 +331,9 @@ export default class ContactForm {
       font-size: 1rem !important;
       line-height: 1.5 !important;
     `;
+    
+    // Set the message AFTER applying styles
+    feedbackElement.textContent = message;
     
     // Scroll feedback into view
     setTimeout(() => {
